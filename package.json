@@ -50,10 +50,10 @@
     "@oxlint/plugins": "1.83.0",
     "@sindresorhus/slugify": "2.2.0",
     "@types/node": "26.6.2",
-    "fallow": "3.27.0",
+    "fallow": "3.34.0",
     "oxlint": "1.83.0",
     "typescript": "7.0.2",
-    "zod": "4.6.1"
+    "zod": "4.6.6"
   },
   "packageManager": "pnpm@12.3.4"
 }
